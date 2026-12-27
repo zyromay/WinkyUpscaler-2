@@ -2,7 +2,9 @@
 
 **WinkyUpscaler 2 takes the overall lead on the classic 4× benchmarks, up to 23× faster.**
 
-Fast, faithful 4× image super-resolution models trained from scratch for [Winky](https://getwinky.me) ([github.com/zyromay/Winky](https://github.com/zyromay/Winky)).
+Fast, faithful 4× image super-resolution models trained from scratch for [Winky](https://github.com/zyromay/Winky), the free photo and video app for Windows.
+
+**Just want to upscale a photo?** [Get Winky](#use-it-in-winky): both models are built in, no Python needed.
 
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
 [![Scale](https://img.shields.io/badge/scale-4x-purple.svg)](#models)
@@ -19,6 +21,30 @@ Fast, faithful 4× image super-resolution models trained from scratch for [Winky
 </picture>
 
 The benchmarks in the ranking shrink clean photos. On real camera photos the lead disappears, and Real-ESRGAN x4plus wins on DRealSR: see [all results and limits](BENCHMARKS.md).
+
+## Use it in Winky
+
+<p align="center">
+  <a href="https://github.com/zyromay/Winky"><img src="assets/winky-banner.webp" alt="Winky: free photo and video tools for Windows" width="880"></a>
+</p>
+
+Winky is the free, open source Windows app these models were made for. Press <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Space</kbd>, drop a photo and choose **Upscale**. It runs on your PC, with no account and no watermark.
+
+| Tool | What it does |
+| --- | --- |
+| **Upscale** | ×2 or ×4 with WinkyUpscaler 2, Fast or Detailed, on the GPU or the CPU |
+| **Remove background** | Transparent PNG, or an editable mask in Photoshop |
+| **Compress** | Smaller photos and videos, with a size estimate before you save |
+| **Convert** | Photos and videos to other formats and sizes |
+| **Download from link** | MP4 video or MP3 audio |
+
+<p align="center">
+  <a href="https://getwinky.me/download/winky"><img src="assets/winky-download.png" alt="Download Winky for Windows" width="320"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/zyromay/Winky">Winky on GitHub</a> · <a href="https://getwinky.me">getwinky.me</a>
+</p>
 
 ## Highlights
 
