@@ -52,12 +52,13 @@ fast.eval()
 
 - **Hardware:** Google Colab L4 (`BF16` autocast).
 - **Stage 1 (fidelity):**
-  - Detailed: 260,000 steps (Charbonnier + spectral loss + intermediate `×2` loss).
+  - Detailed: 260,000 steps (Charbonnier + spectral loss + intermediate `×2` loss), restarted from an early healthy checkpoint after a first run diverged.
   - Fast: 240,000 steps, distilled from Stage-1 Detailed.
 - **Stage 2 (perceptual + anti-grid):**
   - Paired **UNet discriminator** (pixel-wise RpGAN comparing real vs fake at the same coordinates, fed both the image and 16× high-pass residuals, with R1/R2-style regularization).
   - Additional losses: LDL, anti-grid loss, VGG/DISTS (training-only), and **DINOv2 feature guidance** (Apache-2.0, training-only).
   - Realism/GAN loss is **disabled on synthetic text** and lowered to `0.35` on real text so the model recovers real letters instead of hallucinating glyphs.
+  - Detailed Stage 2 was not a single run: it ended with four rounds in a row (8,000, 6,000, 10,000 and 7,500 steps). From the second one on, each round kept the discriminator already trained by the previous one.
   - Fast Stage 2 (20,000 steps) is distilled from the final Stage-2 Detailed teacher (`0.5` imitation weight).
 - **Guardrails:** automatic gradient spike capping (`3×` running norm), step skipping (`>10×`), and rollback on divergence.
 
