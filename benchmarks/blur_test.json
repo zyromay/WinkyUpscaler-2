@@ -1,0 +1,46 @@
+{
+  "metric": "LPIPS (AlexNet), lower is better",
+  "setup": "640x640 photo, area downscale to 160x160, Gaussian blur sigma 1.0 px, then 4x",
+  "photos": {
+    "skin": 40,
+    "text": 40
+  },
+  "detailed_beats_every_other_model_in": 77,
+  "models": {
+    "Winky V2 Detailed": {
+      "skin": 0.1777,
+      "text": 0.1989,
+      "all": 0.1883
+    },
+    "Winky V2 Fast": {
+      "skin": 0.2151,
+      "text": 0.2572,
+      "all": 0.2362
+    },
+    "NMKD-Siax 200k": {
+      "skin": 0.4791,
+      "text": 0.6134,
+      "all": 0.5462
+    },
+    "4x-UltraSharp": {
+      "skin": 0.2639,
+      "text": 0.2575,
+      "all": 0.2607
+    },
+    "ClearRealityV1": {
+      "skin": 0.3011,
+      "text": 0.3423,
+      "all": 0.3217
+    },
+    "Real-ESRGAN x4plus": {
+      "skin": 0.313,
+      "text": 0.2522,
+      "all": 0.2826
+    },
+    "HAT-L (Nomos8k)": {
+      "skin": 0.2598,
+      "text": 0.2373,
+      "all": 0.2486
+    }
+  }
+}

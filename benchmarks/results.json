@@ -1,0 +1,212 @@
+{
+  "gpu": "NVIDIA GeForce GTX 1660 Ti",
+  "models": {
+    "Winky V2 Detailed": {
+      "size_mb_note": 19.63,
+      "datasets": {
+        "Set14": {
+          "n": 14,
+          "lpips": 0.1409,
+          "psnr_y": 27.15,
+          "ssim_y": 0.7354
+        },
+        "BSD100": {
+          "n": 100,
+          "lpips": 0.1833,
+          "psnr_y": 26.23,
+          "ssim_y": 0.6887
+        },
+        "Urban100": {
+          "n": 100,
+          "lpips": 0.1587,
+          "psnr_y": 24.76,
+          "ssim_y": 0.7414
+        }
+      },
+      "params_m": 10.21,
+      "gpu_448_ms": 313.2,
+      "gpu_speed_mode": "448x448"
+    },
+    "Winky V2 Fast": {
+      "size_mb_note": 3.14,
+      "datasets": {
+        "Set14": {
+          "n": 14,
+          "lpips": 0.1766,
+          "psnr_y": 27.02,
+          "ssim_y": 0.7318
+        },
+        "BSD100": {
+          "n": 100,
+          "lpips": 0.2284,
+          "psnr_y": 26.27,
+          "ssim_y": 0.6861
+        },
+        "Urban100": {
+          "n": 100,
+          "lpips": 0.1967,
+          "psnr_y": 24.32,
+          "ssim_y": 0.7221
+        }
+      },
+      "params_m": 1.62,
+      "gpu_448_ms": 67.7,
+      "gpu_speed_mode": "448x448"
+    },
+    "ClearRealityV1": {
+      "size_mb_note": 8.6,
+      "datasets": {
+        "Set14": {
+          "n": 14,
+          "lpips": 0.2176,
+          "psnr_y": 25.83,
+          "ssim_y": 0.7133
+        },
+        "BSD100": {
+          "n": 100,
+          "lpips": 0.2615,
+          "psnr_y": 25.61,
+          "ssim_y": 0.6717
+        },
+        "Urban100": {
+          "n": 100,
+          "lpips": 0.2178,
+          "psnr_y": 23.59,
+          "ssim_y": 0.7108
+        }
+      },
+      "params_m": 2.24,
+      "gpu_448_ms": 65.7,
+      "gpu_speed_mode": "448x448"
+    },
+    "Real-ESRGAN x4plus": {
+      "size_mb_note": 63.9,
+      "datasets": {
+        "Set14": {
+          "n": 14,
+          "lpips": 0.2352,
+          "psnr_y": 25.41,
+          "ssim_y": 0.6946
+        },
+        "BSD100": {
+          "n": 100,
+          "lpips": 0.2841,
+          "psnr_y": 25.12,
+          "ssim_y": 0.6528
+        },
+        "Urban100": {
+          "n": 100,
+          "lpips": 0.2141,
+          "psnr_y": 22.68,
+          "ssim_y": 0.6853
+        }
+      },
+      "params_m": 16.7,
+      "gpu_448_ms": 1593.1,
+      "gpu_speed_mode": "448x448"
+    },
+    "4x-UltraSharp": {
+      "size_mb_note": 63.8,
+      "datasets": {
+        "Set14": {
+          "n": 14,
+          "lpips": 0.2102,
+          "psnr_y": 25.12,
+          "ssim_y": 0.6677
+        },
+        "BSD100": {
+          "n": 100,
+          "lpips": 0.2499,
+          "psnr_y": 24.55,
+          "ssim_y": 0.6148
+        },
+        "Urban100": {
+          "n": 100,
+          "lpips": 0.1949,
+          "psnr_y": 22.98,
+          "ssim_y": 0.6825
+        }
+      },
+      "params_m": 16.7,
+      "gpu_448_ms": 1600.7,
+      "gpu_speed_mode": "448x448"
+    },
+    "NMKD-Siax 200k": {
+      "size_mb_note": 63.8,
+      "datasets": {
+        "Set14": {
+          "n": 14,
+          "lpips": 0.1648,
+          "psnr_y": 26.07,
+          "ssim_y": 0.7074
+        },
+        "BSD100": {
+          "n": 100,
+          "lpips": 0.2006,
+          "psnr_y": 25.12,
+          "ssim_y": 0.6524
+        },
+        "Urban100": {
+          "n": 100,
+          "lpips": 0.1402,
+          "psnr_y": 24.35,
+          "ssim_y": 0.7424
+        }
+      },
+      "params_m": 16.7,
+      "gpu_448_ms": 1601.1,
+      "gpu_speed_mode": "448x448"
+    },
+    "Bicubic": {
+      "size_mb_note": 0.0,
+      "datasets": {
+        "Set14": {
+          "n": 14,
+          "lpips": 0.4408,
+          "psnr_y": 26.22,
+          "ssim_y": 0.7087
+        },
+        "BSD100": {
+          "n": 100,
+          "lpips": 0.5286,
+          "psnr_y": 26.05,
+          "ssim_y": 0.6721
+        },
+        "Urban100": {
+          "n": 100,
+          "lpips": 0.4724,
+          "psnr_y": 23.24,
+          "ssim_y": 0.6615
+        }
+      },
+      "params_m": 0.0
+    },
+    "HAT-L (Nomos8k)": {
+      "size_mb_note": 157.6,
+      "params_m": 40.85,
+      "gpu_448_ms": null,
+      "gpu_measured_ms": 5957.8,
+      "gpu_speed_mode": "256x256",
+      "datasets": {
+        "Set14": {
+          "n": 14,
+          "lpips": 0.1755,
+          "psnr_y": 26.5,
+          "ssim_y": 0.7226
+        },
+        "BSD100": {
+          "n": 100,
+          "lpips": 0.2201,
+          "psnr_y": 25.92,
+          "ssim_y": 0.6756
+        },
+        "Urban100": {
+          "n": 100,
+          "lpips": 0.1697,
+          "psnr_y": 24.3,
+          "ssim_y": 0.7383
+        }
+      }
+    }
+  }
+}
