@@ -2,17 +2,17 @@
 
 **Winky V2 takes the overall lead, up to 23× faster.** Detailed has the best three-dataset average in LPIPS, PSNR-Y and SSIM-Y, and Winky V2 is first in 7 of 9 single tests. `NMKD-Siax 200k` wins the other two, both on Urban100. Detailed is 5.1× faster than the ESRGAN-class models, Fast up to 23×.
 
-<p>
-  <a href="benchmarks/ranking-dark.png#gh-dark-mode-only"><img src="benchmarks/ranking-dark.png" width="880" alt="Overall ranking. Winky V2 Detailed is first for quality and 5 times faster than Real-ESRGAN x4plus. NMKD-Siax 200k is second, HAT-L third, and Winky V2 Fast fourth and 23 times faster."></a>
-  <a href="benchmarks/ranking-light.png#gh-light-mode-only"><img src="benchmarks/ranking-light.png" width="880" alt="Overall ranking. Winky V2 Detailed is first for quality and 5 times faster than Real-ESRGAN x4plus. NMKD-Siax 200k is second, HAT-L third, and Winky V2 Fast fourth and 23 times faster."></a>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="benchmarks/ranking-dark.png">
+  <img src="benchmarks/ranking-light.png" width="880" alt="Overall ranking. Winky V2 Detailed is first for quality and 5 times faster than Real-ESRGAN x4plus. NMKD-Siax 200k is second, HAT-L third, and Winky V2 Fast fourth and 23 times faster.">
+</picture>
 
 ## Quality, test by test
 
-<p>
-  <a href="benchmarks/quality-dark.png#gh-dark-mode-only"><img src="benchmarks/quality-dark.png" width="880" alt="LPIPS visual error on Set14, BSD100 and Urban100, lower is better. Winky V2 Detailed is first on Set14 and BSD100, and second on Urban100 behind NMKD-Siax 200k."></a>
-  <a href="benchmarks/quality-light.png#gh-light-mode-only"><img src="benchmarks/quality-light.png" width="880" alt="LPIPS visual error on Set14, BSD100 and Urban100, lower is better. Winky V2 Detailed is first on Set14 and BSD100, and second on Urban100 behind NMKD-Siax 200k."></a>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="benchmarks/quality-dark.png">
+  <img src="benchmarks/quality-light.png" width="880" alt="LPIPS visual error on Set14, BSD100 and Urban100, lower is better. Winky V2 Detailed is first on Set14 and BSD100, and second on Urban100 behind NMKD-Siax 200k.">
+</picture>
 
 ## Speed
 
@@ -79,10 +79,10 @@ HAT-L nearly filled the 6 GB of video memory at 448×448, so it was timed at 256
 
 ## Blurry photos
 
-<p>
-  <a href="benchmarks/blurry-dark.png#gh-dark-mode-only"><img src="benchmarks/blurry-dark.png" width="880" alt="A clean face and two clean signs, two blurry faces, then a very blurry face and sign, upscaled 4 times by NMKD-Siax, 4x-UltraSharp, HAT-L and Winky V2 Detailed, next to the original. Winky V2 Detailed is the closest to the original."></a>
-  <a href="benchmarks/blurry-light.png#gh-light-mode-only"><img src="benchmarks/blurry-light.png" width="880" alt="A clean face and two clean signs, two blurry faces, then a very blurry face and sign, upscaled 4 times by NMKD-Siax, 4x-UltraSharp, HAT-L and Winky V2 Detailed, next to the original. Winky V2 Detailed is the closest to the original."></a>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="benchmarks/blurry-dark.png">
+  <img src="benchmarks/blurry-light.png" width="880" alt="A clean face and two clean signs, two blurry faces, then a very blurry face and sign, upscaled 4 times by NMKD-Siax, 4x-UltraSharp, HAT-L and Winky V2 Detailed, next to the original. Winky V2 Detailed is the closest to the original.">
+</picture>
 
 We blurred 80 photos (40 with text, 40 skin close-ups) and upscaled them with every model. **Winky V2 Detailed has the lowest visual error in 77 of 80.** The examples above are hand-picked; the table covers all 80 at the "Blurry" level.
 

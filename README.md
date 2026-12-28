@@ -10,23 +10,22 @@ Fast, faithful 4× image super-resolution models trained from scratch for [Winky
 [![Scale](https://img.shields.io/badge/scale-4x-purple.svg)](#models)
 [![Winky](https://img.shields.io/badge/app-getwinky.me-7640F3.svg)](https://getwinky.me)
 
-<p>
-  <a href="benchmarks/ranking-dark.png#gh-dark-mode-only"><img src="benchmarks/ranking-dark.png" width="880" alt="Overall ranking. Winky V2 Detailed is first for quality and 5 times faster than Real-ESRGAN x4plus. NMKD-Siax 200k is second, HAT-L third, and Winky V2 Fast fourth and 23 times faster."></a>
-  <a href="benchmarks/ranking-light.png#gh-light-mode-only"><img src="benchmarks/ranking-light.png" width="880" alt="Overall ranking. Winky V2 Detailed is first for quality and 5 times faster than Real-ESRGAN x4plus. NMKD-Siax 200k is second, HAT-L third, and Winky V2 Fast fourth and 23 times faster."></a>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="benchmarks/ranking-dark.png">
+  <img src="benchmarks/ranking-light.png" width="880" alt="Overall ranking. Winky V2 Detailed is first for quality and 5 times faster than Real-ESRGAN x4plus. NMKD-Siax 200k is second, HAT-L third, and Winky V2 Fast fourth and 23 times faster.">
+</picture>
 
-<p>
-  <a href="benchmarks/blurry-dark.png#gh-dark-mode-only"><img src="benchmarks/blurry-dark.png" width="880" alt="A clean face and two clean signs, two blurry faces, then a very blurry face and sign, upscaled 4 times by NMKD-Siax, 4x-UltraSharp, HAT-L and Winky V2 Detailed, next to the original. Winky V2 Detailed is the closest to the original."></a>
-  <a href="benchmarks/blurry-light.png#gh-light-mode-only"><img src="benchmarks/blurry-light.png" width="880" alt="A clean face and two clean signs, two blurry faces, then a very blurry face and sign, upscaled 4 times by NMKD-Siax, 4x-UltraSharp, HAT-L and Winky V2 Detailed, next to the original. Winky V2 Detailed is the closest to the original."></a>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="benchmarks/blurry-dark.png">
+  <img src="benchmarks/blurry-light.png" width="880" alt="A clean face and two clean signs, two blurry faces, then a very blurry face and sign, upscaled 4 times by NMKD-Siax, 4x-UltraSharp, HAT-L and Winky V2 Detailed, next to the original. Winky V2 Detailed is the closest to the original.">
+</picture>
 
 The benchmarks in the ranking shrink clean photos. On real camera photos the lead disappears, and Real-ESRGAN x4plus wins on DRealSR: see [all results and limits](BENCHMARKS.md).
 
 ## Use it in Winky
 
 <p align="center">
-  <a href="https://github.com/zyromay/Winky#gh-dark-mode-only"><img src="assets/winky-banner-night.webp" alt="Winky: free photo and video tools for Windows" width="880"></a>
-  <a href="https://github.com/zyromay/Winky#gh-light-mode-only"><img src="assets/winky-banner.webp" alt="Winky: free photo and video tools for Windows" width="880"></a>
+  <a href="https://github.com/zyromay/Winky"><img src="assets/winky-banner.webp" alt="Winky: free photo and video tools for Windows" width="880"></a>
 </p>
 
 Winky is the free, open source Windows app these models were made for. Press <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Space</kbd>, drop a photo and choose **Upscale**. It runs on your PC, with no account and no watermark.
