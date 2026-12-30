@@ -107,3 +107,5 @@ with torch.inference_mode():
 - **Code & Weights:** **Apache-2.0** (see [`LICENSE`](LICENSE) and [`NOTICE`](NOTICE)). Attribution appreciated: *WinkyUpscaler 2 by Luca Castelli / [getwinky.me](https://getwinky.me)*.
 - **Training-only networks:** Stage 2 used **DINOv2** (Apache-2.0) and standard **VGG/DISTS** perceptual losses strictly during training; none ship inside the exported weights.
 - **Data:** PD12M (CC0 1.0: `50,339` crops · Public Domain Mark 1.0: `15,589` crops) + OFL-1.1 synthetic text (`12,000` crops). See [`DATASET.md`](DATASET.md) for portrait-rights notes.
+
+<sub>WinkyUpscaler is free and stays free. If you'd like to help, there's a <a href="https://ko-fi.com/winkyupscale">Ko-fi</a>.</sub>
