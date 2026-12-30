@@ -9,6 +9,7 @@ Fast, faithful 4× image super-resolution models trained from scratch for [Winky
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
 [![Scale](https://img.shields.io/badge/scale-4x-purple.svg)](#models)
 [![Winky](https://img.shields.io/badge/app-getwinky.me-7640F3.svg)](https://getwinky.me)
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-support-FF5E5B.svg?logo=kofi&logoColor=white)](https://ko-fi.com/winkyupscale)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="benchmarks/ranking-dark.png">
