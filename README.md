@@ -109,4 +109,8 @@ with torch.inference_mode():
 - **Training-only networks:** Stage 2 used **DINOv2** (Apache-2.0) and standard **VGG/DISTS** perceptual losses strictly during training; none ship inside the exported weights.
 - **Data:** PD12M (CC0 1.0: `50,339` crops · Public Domain Mark 1.0: `15,589` crops) + OFL-1.1 synthetic text (`12,000` crops). See [`DATASET.md`](DATASET.md) for portrait-rights notes.
 
+## Custom Models & Commercial Inquiries
+
+Need a lightweight super-resolution model fine-tuned on your own domain (print, e-commerce, documents, game textures) or fast ONNX / Direct3D 12 / WebGPU / NPU integration? Reach out at [luca.castelli010@gmail.com](mailto:luca.castelli010@gmail.com).
+
 <sub>WinkyUpscaler is free and stays free. If you'd like to help, there's a <a href="https://ko-fi.com/winkyupscale">Ko-fi</a>.</sub>
